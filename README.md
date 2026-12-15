@@ -4,19 +4,19 @@
   </a>
 </p>
 
-[![All Contributors](https://img.shields.io/badge/all_contributors-1-blue.svg?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=YAMAHA.yds-snippets#:~:text=Motor%20Corperation%20USA-,Contributors,-%E2%9C%A8) ![Snippet Count](https://img.shields.io/badge/Custom_Snippets-42-orange.svg?style=flat-square)
+[![All Contributors](https://img.shields.io/badge/all_contributors-1-blue.svg?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=YAMAHA.yds-snippets#:~:text=Motor%20Corporation%20USA-,Contributors,-%E2%9C%A8) ![Yamaha team extensions (2023-24)](https://img.shields.io/badge/Yamaha_team_extensions-2023--24-blue.svg?style=flat-square) ![Status](https://img.shields.io/badge/status-no_longer_maintained-lightgrey.svg?style=flat-square) ![Snippet Count](https://img.shields.io/badge/Custom_Snippets-27-orange.svg?style=flat-square)
 
 # YDS Snippet Library
 
-Created for YDS Development Team. Contains useful snippets for typescript development.
+> **Time capsule (no longer maintained).** Built for the Yamaha YDS development team in 2023-2024 and published to the VS Code Marketplace as [`YAMAHA.yds-snippets`](https://marketplace.visualstudio.com/items?itemName=YAMAHA.yds-snippets) (version 0.1.15). Maintained until July 2024 (last commit 2024-07-22); this repository is now frozen as a record. The maintained counterpart lives under XYIANSoftware: [XYIANSoftware/XYS-snippets-common](https://github.com/XYIANSoftware/XYS-snippets-common).
+
+Created for the YDS Development Team. Contains 27 snippets for TypeScript React (`.tsx`) development.
 
 ![Example using yxf](https://media.giphy.com/media/iMz4SYVtEghHP7VGDj/giphy.gif)
 
-## Getting Started
+## Usage
 
-- currently updating snippet grid and is planned for release 1.0.0
-- all snippets can be viewed through intellisense by typing yx in any .tsx file. ( TSX FILES ONLY )
-- snippet updated are planned weekly, please enable auto updates
+- All snippets are available through IntelliSense by typing `y` or `yx` in a `.tsx` file (TSX only: the snippets are scoped to `typescriptreact`).
 
 | Snippet | Description                           |
 | ------- | ------------------------------------- |
@@ -26,25 +26,19 @@ Created for YDS Development Team. Contains useful snippets for typescript develo
 | yxa     | api library                           |
 | yxf     | form library                          |
 | yxg     | grid library                          |
+| yxh     | hooks (copy to clipboard)             |
 
 ## For more information
 
 - [Repository](https://github.com/XYIAN/yds-snippets)
 
-**Happy Holidays Everyone!**
+### Note to the public
 
-### UPDATES
-
-- This is currently a shell, new gifs, snippets, and extension page comming soon.
-- snippet testing in progress, release planned for 1//1/24
-
-### NOTE TO THE PUBLIC
-
-- while this library is public, the components these snippets correspond to are not which means many of these will not work for public users
+- While this repository is public, the components these snippets correspond to are not, so many of these snippets will not work for public users.
 
 #### Privacy
 
-All images and branding belong to Yamaha Motor Corperation USA
+All images and branding belong to Yamaha Motor Corporation USA
 
 ## Contributors ✨
 
@@ -53,7 +47,7 @@ All images and branding belong to Yamaha Motor Corperation USA
 <!-- markdownlint-disable -->
 <table>
   <tr>
-    <td align="center"><a href=https://www.linkedin.com/in/kxdilbeck/><img src=https://media.licdn.com/dms/image/C5603AQE80kHro8-3dA/profile-displayphoto-shrink_100_100/0/1636953516875?e=1705536000&v=beta&t=V7DotdQ6n1Ym1_HnoSnrnDMfoNzfHSAhFNEx6dTX0RE width="100px;" alt="B2D1"/><br /><sub><b>Kyle Dilbeck</b></sub></a><br /><a href=https://github.com/XYIAN/yamaha-extensionPack/issues title="Developer">⚡</a></td>
+    <td align="center"><a href=https://www.linkedin.com/in/kxdilbeck/><img src=https://github.com/XYIAN.png?size=100 width="100px;" alt="B2D1"/><br /><sub><b>Kyle Dilbeck</b></sub></a><br /><a href=https://github.com/XYIAN/yamaha-extensionPack/issues title="Developer">⚡</a></td>
    
     
 </table>
